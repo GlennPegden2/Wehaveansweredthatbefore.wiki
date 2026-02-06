@@ -1,3 +1,5 @@
+You appear to have asked a question that has been answered multiple times. Here is a pre-prepared, fact-check and cited summary:
+
 ## Summary:
 
 Whilst in its early days the NSDAP did have a left wing element, Hitler himself never embarrassed these. By the time he ceased power they had been abandoned by the party and soon after he executed their architect
